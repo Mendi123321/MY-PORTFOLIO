@@ -1,0 +1,441 @@
+body {
+    /* height: 3400px; */
+    background-color: black;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* section {
+    padding: 100px 20px;
+} */
+
+
+.nav-container {
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-container ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    list-style-type: none;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.nav-container li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-container li a:link {
+    text-decoration: none;
+    color: blue;
+}
+
+.nav-container li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.nav-container li a:active {
+    text-decoration: underline;
+    color: white;
+}
+
+.nav-container li a:visited {
+    color: black;
+}
+
+.container-1 {
+    /* background-color: blue; */
+    height: 500px;
+    position: relative;
+}
+
+
+.intro-1 {
+    padding-top: 60px;
+    padding-left: 50px;
+}
+
+.intro-1 span {
+    font-size: 50px;
+    color: white;
+    /* width: 100px; */
+}
+
+.intro-1>span:nth-child(2) {
+    color: rgb(9, 197, 9);
+    ;
+}
+
+.intro-1 p {
+    font-size: 30px;
+    color: white;
+}
+
+.intro-1 button {
+    width: 150px;
+    height: 40px;
+    background-color: rgb(9, 197, 9);
+    border: none;
+    color: white;
+}
+
+.container-1 img {
+    height: 500px;
+    width: 400px;
+    position: absolute;
+    top: 0;
+    left: 58%;
+}
+
+.first-circle {
+    height: 250px;
+    width: 250px;
+    background-color: rgb(9, 197, 9);
+    position: absolute;
+    top: 4%;
+    left: 60%;
+    border-radius: 120px;
+}
+
+.second-circle {
+    height: 250px;
+    width: 250px;
+    background-color: white;
+    position: absolute;
+    top: 40%;
+    left: 64%;
+    border-radius: 120px;
+}
+
+.container-2 {
+    height: 500px;
+    /* background-color: blueviolet; */
+    position: relative;
+}
+
+.picture {
+    height: 450px;
+    width: 40%;
+    margin-top: 3%;
+    background-color: antiquewhite;
+}
+
+.picture img {
+    height: 475px;
+    width: 400px;
+    position: absolute;
+    top: -6%;
+    left: 10%;
+}
+
+.intro-2 {
+    /* height: 450px;
+    width: 50%; */
+    position: absolute;
+    left: 45%;
+    top: 5%;
+}
+
+.intro-2 span {
+    font-size: 60px;
+}
+
+.intro-2>span:nth-child(1) {
+    color: rgb(9, 197, 9);
+}
+
+.intro-2>span:nth-child(2) {
+    color: white;
+}
+
+.intro-2 p {
+    font-size: 30px;
+    line-height: 1.5;
+    color: white;
+}
+
+.intro-2 button {
+    width: 150px;
+    height: 40px;
+    background-color: rgb(9, 197, 9);
+    border: none;
+    color: white;
+}
+
+.service-container {
+    height: 850px;
+    display: flex;
+    justify-content: center;
+    /* background-color: blue; */
+    position: relative;
+}
+
+.our-services {
+
+    font-size: 40px;
+    color: black;
+    gap: 15px;
+    position: absolute;
+    top: 20%;
+    left: 40%;
+}
+
+
+.our-services p {
+    margin-top: 0;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.our-services>span:nth-child(1) {
+    color: white;
+}
+
+.our-services>span:nth-child(2) {
+    color: rgb(9, 197, 9);
+}
+
+.our-services span {
+    color: white;
+}
+
+.service-cards {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    position: absolute;
+    top: 20%;
+    color: white;
+}
+
+
+.service-card-1,
+.service-card-2,
+.service-card-3 {
+    position: relative;
+    border: 1px solid black;
+    height: 500px;
+    width: 40%;
+
+    margin-left: 40px;
+    margin-top: 20px;
+    /* margin: 0 auto; */
+}
+
+.service-card-1 h2,
+.service-card-2 h2,
+.service-card-3 h2 {
+    text-align: center;
+}
+
+.service-card-1 p,
+.service-card-2 p,
+.service-card-3 p {
+    width: 60%;
+    margin: 0 auto;
+    line-height: 1.5;
+    font-size: 25px;
+    margin-left: 130px;
+}
+
+.service-card-1 button,
+.service-card-2 button,
+.service-card-3 button {
+    width: 150px;
+    height: 40px;
+    background-color: rgb(9, 197, 9);
+    border: none;
+
+    margin-left: 180px;
+    margin-top: 20px;
+    color: white;
+
+}
+
+.circle {
+    height: 200px;
+    width: 200px;
+    border-radius: 60%;
+    border: 1px solid black;
+    background-color: rgb(9, 197, 9);
+    ;
+    margin: 0 auto;
+    position: relative;
+
+    margin-top: 10px;
+}
+
+.circle img {
+    position: absolute;
+    top: -40px;
+    left: -30px;
+}
+
+.portfolio-container {
+    height: 800px;
+    /* background-color: aquamarine; */
+    position: relative;
+}
+
+.portfolio-container h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5%;
+    font-size: 50px;
+    color: white;
+}
+
+.screenshots {
+    height: 600px;
+    width: 700px;
+    background-color: white;
+    border-radius: 20px;
+    position: absolute;
+    top: 22%;
+    left: 30%;
+}
+
+.screenshot-1 {
+    height: 250px;
+    width: 250px;
+    border: 5px solid orangered;
+    border-radius: 20px;
+    padding-left: 20px;
+    position: absolute;
+    left: 5%;
+    top: 3%;
+}
+
+.screenshots .screenshot-1 {
+    background: url("./Screenshot\ 1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.screenshot-2 {
+    height: 250px;
+    width: 250px;
+    border: 5px solid orangered;
+    border-radius: 20px;
+    padding-left: 20px;
+    position: absolute;
+    left: 50%;
+    top: 3%;
+}
+
+.screenshots .screenshot-2 {
+    background: url("./Screenshot\ 2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.screenshot-3 {
+    height: 250px;
+    width: 250px;
+    border: 5px solid orangered;
+    border-radius: 20px;
+    padding-left: 20px;
+    position: absolute;
+    left: 5%;
+    top: 53%;
+}
+
+.screenshots .screenshot-3 {
+    background: url("./Screenshot\ 3.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.screenshot-4 {
+    height: 250px;
+    width: 250px;
+    border: 5px solid orangered;
+    border-radius: 20px;
+    padding-left: 20px;
+    position: absolute;
+    left: 50%;
+    top: 53%;
+}
+
+.screenshots .screenshot-4 {
+    background: url("./Zoffice\ Space\ -\ Google\ Chrome\ 4_29_2026\ 6_48_17\ AM\ \(2\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.contact-us-container {
+    height: 800px;
+    /* background-color: brown; */
+}
+
+#my-form {
+    display: block;
+    padding-top: 20px;
+    padding-left: 20%;
+    gap: 40px;
+    position: relative;
+}
+
+#my-form h2 {
+    font-size: 60px;
+    color: white;
+}
+
+#my-form p {
+    font-size: 30px;
+    color: white;
+}
+
+#my-form button {
+    width: 150px;
+    height: 40px;
+    background-color: rgb(9, 197, 9);
+    border: none;
+    color: white;
+    position: absolute;
+    top: 110%;
+    left: 20%;
+}
+
+input {
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    border-color: red;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.footer-container {
+    height: 100px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    /* color: white; */
+}
