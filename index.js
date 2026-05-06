@@ -1,6 +1,26 @@
  const contact=document.getElementById("my-form");
 
- 
+
+
+const burger = document.getElementById("burger");
+const closeIcon = document.getElementById("close");
+const navLinks = document.getElementById("nav-links");
+
+burger.addEventListener("click", () => {
+    navLinks.classList.add("active");
+    burger.classList.add("hide");
+    closeIcon.classList.remove("hide");
+});
+
+closeIcon.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    burger.classList.remove("hide");
+    closeIcon.classList.add("hide");
+});
+
+
+
+
 
  contact.addEventListener("submit", function(e){
 
@@ -22,22 +42,10 @@
         console.log(error);
     });
  });
-
-
-
-
-
-
- 
- 
- 
- 
- 
- 
- 
  
  
  (function(){
             emailjs.init("igLbUv5rgqMqX9au7");
         })();
+        
         

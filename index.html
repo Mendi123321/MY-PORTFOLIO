@@ -6,25 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio Website</title>
     <link rel="stylesheet" href="./index.css">
+    
+        <script src="./index.js" defer>
+
+
+        </script>
 </head>
 
 <body>
+
     <nav class="nav-container">
-        <ul>
-            <li> <a href="#home">Home</a>
-            </li>
-            <li> <a href="#about">About</a>
-            </li>
-            <li> <a href="#services">Services</a>
-            </li>
-            <li> <a href="#contact">Contact</a>
-                            <li> <a href="#portfolio">portfolio</a>
 
-            </li>
-        </ul>
+    <div class="site-logo"></div>
 
-    </nav>
+    <!-- ✅ Toggle button OUTSIDE ul -->
+    <div class="menu-toggle">
+        <ion-icon name="menu-outline" id="burger"></ion-icon>
+        <ion-icon name="close-outline" id="close" class="hide"></ion-icon>
+    </div>
 
+    <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+    </ul>
+
+</nav>
 
     <section id="about">
         <div class="container-1">
@@ -70,30 +79,33 @@
 
 
             <div class="service-cards">
-<div class="service-card-1">
-    <div class="circle">
-        <img src="./laptop.png" alt="#">
-    </div>
-    <h2>Web Design</h2>
-    <p>Web design focuses on creating visually appealing and user-friendly website layiuts. It combines creativity and technical skills to deliver responsive experiences.</p>
-         <button>Learn More</button>
-</div>
-<div class="service-card-2">
-     <div class="circle">
-        <img src="./laptop.png" alt="#">
-    </div>
-    <h2>UI/UX</h2>
-    <p>UI/UX design focuses on creating clear and attractive digital experiences for users. It ensures that websites and apps are easy to use, efficient, and enjoyable to interact with</p>
-         <button>Learn More</button>
-</div>
-<div class="service-card-3">
-     <div class="circle">
-        <img src="./laptop.png" alt="#">
-    </div>
-    <h2>Graphics Design</h2>
-    <p>Graphics design focuses on creating visually appealing content that communicates ideas effectively. It combines creativity,color, and layout to produce engaging designs.</p>
-         <button>Learn More</button>
-</div>
+                <div class="service-card-1">
+                    <div class="circle">
+                        <img src="./laptop.png" alt="#">
+                    </div>
+                    <h2>Web Design</h2>
+                    <p>Web design focuses on creating visually appealing and user-friendly website layiuts. It combines
+                        creativity and technical skills to deliver responsive experiences.</p>
+                    <button>Learn More</button>
+                </div>
+                <div class="service-card-2">
+                    <div class="circle">
+                        <img src="./laptop.png" alt="#">
+                    </div>
+                    <h2>UI/UX</h2>
+                    <p>UI/UX design focuses on creating clear and attractive digital experiences for users. It ensures
+                        that websites and apps are easy to use, efficient, and enjoyable to interact with</p>
+                    <button>Learn More</button>
+                </div>
+                <div class="service-card-3">
+                    <div class="circle">
+                        <img src="./laptop.png" alt="#">
+                    </div>
+                    <h2>Graphics Design</h2>
+                    <p>Graphics design focuses on creating visually appealing content that communicates ideas
+                        effectively. It combines creativity,color, and layout to produce engaging designs.</p>
+                    <button>Learn More</button>
+                </div>
 
 
             </div>
@@ -106,60 +118,50 @@
     <section id="portfolio">
         <div class="portfolio-container">
             <h2>Portfolio</h2>
-          <div class="screenshots">
-            <div class="screenshot-1"></div>
-            <div class="screenshot-2"></div>
-            <div class="screenshot-3"></div>
-            <div class="screenshot-4"></div>
-          </div>
+            <div class="screenshots">
+                <div class="screenshot-1"></div>
+                <div class="screenshot-2"></div>
+                <div class="screenshot-3"></div>
+                <div class="screenshot-4"></div>
+            </div>
         </div>
     </section>
 
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Form</title>
-</head>
+    
 
-<body>
+        <section id="contact">
+            <div class="contact-us-container">
 
-    <section id="contact">
-        <div class="contact-us-container">
-            
-            <form id="my-form">
-                <h2>Contact Us</h2>
-                <p>Feel free to contact us anytime. We will get back to you soon.</p>
+                <form id="my-form">
+                    <h2>Contact Us</h2>
+                    <p>Feel free to contact us anytime. We will get back to you soon.</p>
 
-                <!-- IMPORTANT: name attributes must match EmailJS template -->
-                <input type="text" name="user_name" placeholder="Your Name" required>
+                    <!-- IMPORTANT: name attributes must match EmailJS template -->
+                    <input type="text" name="user_name" placeholder="Your Name" required>
 
-                <input type="email" name="user_email" placeholder="Your Email" required>
+                    <input type="email" name="user_email" placeholder="Your Email" required>
 
-                <input type="text" name="user_address" placeholder="Your Address" required>
+                    <input type="text" name="user_address" placeholder="Your Address" required>
 
-                <textarea name="message" placeholder="Your Message" required cols="50" rows="10"></textarea>
+                    <textarea name="message" placeholder="Your Message" required cols="50" rows="10"></textarea>
 
-                <button type="submit">Send Message</button>
-            </form>
+                    <button type="submit">Send Message</button>
+                </form>
 
+            </div>
+        </section>
+
+
+        <div class="footer-container">
+            <h3>Copyright 2026</h3>
         </div>
-    </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 
 
-    <div class="footer-container">
-        <h3>Copyright 2026</h3>
-    </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
 
-
-   
-    <script src="./index.js">
-       
-        
-    </script>
-</body>
-
-</html>
+    </html>
